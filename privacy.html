@@ -19,7 +19,7 @@
 <h1>Privacy Policy</h1>
 <p class="lede">What phriend collects, why, who else sees it, and how to
 see or delete everything.</p>
-<p class="updated">Last updated: 20 September 2026</p>
+<p class="updated">Last updated: 28 December 2026</p>
 
 <h2>Who we are</h2>
 <p>phriend is made by <strong>Anand Gopinath</strong>, acting as the data
@@ -70,9 +70,11 @@ for interests.</p>
 
 <p><strong>Where you are — as a place name only.</strong> Your phone
 works out the town or city you are in and, sometimes, a general venue
-type such as "cinema" or "airport". <strong>Only that word is sent to us.
-Your exact coordinates never leave your phone</strong>, and our servers
-actively reject any request that contains them.</p>
+type such as "cinema" or "airport". To do that, your phone asks Apple's
+map service, which may receive your location to answer. <strong>Only the
+town, and sometimes the venue type, is sent to us. We never receive your
+exact coordinates</strong>, and our servers actively reject any request
+that contains them.</p>
 
 <p><strong>Whether you are away from home.</strong> So your phriend can
 tell a holiday from an ordinary Tuesday, your phone keeps a list of which
@@ -97,10 +99,10 @@ the place may become one of the interest tags described above.</p>
 for hospitals, pharmacies, clinics or places of worship, so it cannot
 know you were at one.</p>
 
-<p><strong>Weather.</strong> If your phone can provide it, the
-conditions and temperature where you are, so your phriend can talk about
-the rain. (This is not working at present, so in practice we receive
-nothing here.)</p>
+<p><strong>Weather.</strong> If location is on, the conditions, the
+temperature and whether it is daylight where you are, so your phriend can
+talk about the rain. To get them, your phone asks Apple's weather service,
+using a rounded location, accurate to about 11 km.</p>
 
 <p><strong>Movement — as a single word.</strong> If you allow it, your
 phone sends one word: "stationary", "walking", "running", "driving" or
@@ -145,6 +147,7 @@ instructions and may not use your data for their own purposes.</p>
     <tr><td><strong>Anthropic</strong></td><td>Conversation content and your phriend's context</td><td>Generating your phriend's replies</td></tr>
     <tr><td><strong>Tavily</strong></td><td>Short interest words only — never conversation text, never children's data</td><td>Looking up something new about an interest</td></tr>
     <tr><td><strong>Apple</strong></td><td>Your device notification token</td><td>Delivering notifications</td></tr>
+    <tr><td><strong>Apple</strong> (maps and weather)</td><td>Your location, sent by your phone and not by us</td><td>Looking up which town or kind of place you are in, and the weather there</td></tr>
   </tbody>
 </table>
 </div>
